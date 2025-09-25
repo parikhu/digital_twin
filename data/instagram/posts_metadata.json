@@ -1,0 +1,53 @@
+[
+  {
+    "post_id": "ig_post_001",
+    "caption": "Beautiful sunset at the beach! 🌅 Perfect end to an amazing day. #beach #sunset #vacation #grateful",
+    "hashtags": ["beach", "sunset", "vacation", "grateful"],
+    "timestamp": "2024-01-15T18:30:00Z",
+    "engagement": {
+      "likes": 45,
+      "comments": 8,
+      "shares": 2
+    },
+    "image_path": "data/instagram/images/posts/2024-01-15_beach_vacation.jpg",
+    "visual_analysis": {
+      "objects_detected": ["beach", "sunset", "ocean", "sand"],
+      "mood": "peaceful",
+      "colors": ["orange", "blue", "gold", "white"]
+    }
+  },
+  {
+    "post_id": "ig_post_002",
+    "caption": "Morning workout complete! 💪 Nothing beats starting the day with some exercise. #fitness #morning #motivation #healthylifestyle",
+    "hashtags": ["fitness", "morning", "motivation", "healthylifestyle"],
+    "timestamp": "2024-01-20T07:15:00Z",
+    "engagement": {
+      "likes": 32,
+      "comments": 5,
+      "shares": 1
+    },
+    "image_path": "data/instagram/images/posts/2024-01-20_workout.jpg",
+    "visual_analysis": {
+      "objects_detected": ["gym", "weights", "person", "equipment"],
+      "mood": "energetic",
+      "colors": ["gray", "black", "red"]
+    }
+  },
+  {
+    "post_id": "ig_post_003",
+    "caption": "Coffee and code ☕️ Perfect combination for a productive day. Working on some exciting new projects! #coding #coffee #productivity #tech",
+    "hashtags": ["coding", "coffee", "productivity", "tech"],
+    "timestamp": "2024-01-25T09:00:00Z",
+    "engagement": {
+      "likes": 28,
+      "comments": 12,
+      "shares": 3
+    },
+    "image_path": "data/instagram/images/posts/2024-01-25_coffee_coding.jpg",
+    "visual_analysis": {
+      "objects_detected": ["laptop", "coffee", "desk", "code"],
+      "mood": "focused",
+      "colors": ["brown", "silver", "white", "black"]
+    }
+  }
+]

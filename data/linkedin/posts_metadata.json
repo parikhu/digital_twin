@@ -1,0 +1,41 @@
+[
+  {
+    "post_id": "li_post_001",
+    "content": "Excited to share that I've completed my certification in Machine Learning! The journey of continuous learning never stops. Grateful for all the mentors and colleagues who supported me along the way. #MachineLearning #Certification #ContinuousLearning #TechCareer",
+    "hashtags": ["MachineLearning", "Certification", "ContinuousLearning", "TechCareer"],
+    "timestamp": "2024-01-10T14:00:00Z",
+    "engagement": {
+      "likes": 67,
+      "comments": 23,
+      "shares": 8
+    },
+    "post_type": "achievement",
+    "industry_tags": ["technology", "artificial_intelligence", "education"]
+  },
+  {
+    "post_id": "li_post_002",
+    "content": "Just finished reading 'Atomic Habits' by James Clear. The concept of 1% improvement daily really resonates with me. Small consistent actions lead to remarkable results. What's your favorite productivity book? #Productivity #Books #PersonalDevelopment #Growth",
+    "hashtags": ["Productivity", "Books", "PersonalDevelopment", "Growth"],
+    "timestamp": "2024-01-12T16:30:00Z",
+    "engagement": {
+      "likes": 34,
+      "comments": 18,
+      "shares": 5
+    },
+    "post_type": "thought_leadership",
+    "industry_tags": ["personal_development", "productivity", "books"]
+  },
+  {
+    "post_id": "li_post_003",
+    "content": "Thrilled to announce that our team's project has been selected for the Innovation Award! This recognition means a lot to our entire team. Thank you to everyone who believed in our vision. #Innovation #TeamWork #Award #Grateful",
+    "hashtags": ["Innovation", "TeamWork", "Award", "Grateful"],
+    "timestamp": "2024-01-28T11:00:00Z",
+    "engagement": {
+      "likes": 89,
+      "comments": 31,
+      "shares": 12
+    },
+    "post_type": "achievement",
+    "industry_tags": ["innovation", "teamwork", "recognition"]
+  }
+]

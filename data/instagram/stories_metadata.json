@@ -1,0 +1,24 @@
+[
+  {
+    "story_id": "ig_story_001",
+    "content": "Good morning! Starting the day with some meditation 🧘‍♀️",
+    "timestamp": "2024-01-18T06:30:00Z",
+    "image_path": "data/instagram/images/stories/2024-01-18_morning_meditation.jpg",
+    "visual_analysis": {
+      "objects_detected": ["person", "yoga_mat", "window", "plants"],
+      "mood": "calm",
+      "colors": ["green", "white", "natural"]
+    }
+  },
+  {
+    "story_id": "ig_story_002",
+    "content": "Lunch break! This salad is amazing 🥗",
+    "timestamp": "2024-01-22T12:30:00Z",
+    "image_path": "data/instagram/images/stories/2024-01-22_lunch_salad.jpg",
+    "visual_analysis": {
+      "objects_detected": ["salad", "bowl", "vegetables", "table"],
+      "mood": "fresh",
+      "colors": ["green", "red", "yellow", "white"]
+    }
+  }
+]
